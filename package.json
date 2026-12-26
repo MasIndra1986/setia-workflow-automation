@@ -1,0 +1,1 @@
+{"description":"Setia Digital AI workflow automation portfolio sample, simulated only","engines":{"node":">=18"},"name":"setia-workflow-automation-sample","private":true,"scripts":{"demo":"node demo.js","test":"node --test"},"version":"0.1.0"}
