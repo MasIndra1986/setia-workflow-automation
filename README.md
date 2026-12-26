@@ -31,3 +31,5 @@ Buka `public/index.html` di browser untuk halaman demo statis. Folder `public/` 
 - Estimasi waktu hemat memakai asumsi contoh manual 12 menit menjadi 3 menit per order, bukan klaim hasil pelanggan.
 - Produksi nyata membutuhkan integrasi kanal resmi, database, autentikasi, access control, observability, backup, dan persetujuan pelanggan tertulis.
 - Dibangun dengan bantuan AI, ditinjau sebagai sample Setia Digital.
+---
+Built AI-assisted, then reviewed and tested by Indra Setiawan, Setia Digital, Banyuwangi, Indonesia. Portfolio sample with fictional data only, not client work. 8 of 8 tests passed.
